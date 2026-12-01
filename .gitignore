@@ -1,0 +1,13 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.mp3
+*.mp4
+*.webm
+*.wav
+*.pkl
+*.joblib
+*.zip

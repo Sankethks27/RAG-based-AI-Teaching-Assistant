@@ -255,17 +255,9 @@ These are ideas for future development, **not features claimed to exist today**:
 - Add batch indexing, incremental updates, and configurable retrieval settings.
 - Evaluate answer quality and implement stronger evidence-grounded citations.
 
-## 🤝 Contributing
-
-Contributions and suggestions are welcome. Open an [issue](https://github.com/Sankethks27/RAG-based-AI-Teaching-Assistant/issues) to discuss a bug or improvement, or submit a pull request with your proposed changes.
-
 ## 👨‍💻 Author
 
 **[Sankethks27](https://github.com/Sankethks27)**
-
-## 📄 License
-
-No license file was found at the repository root during review. Add a `LICENSE` file if you want to specify how others may use or redistribute this project.
 
 ---
 
@@ -276,10 +268,6 @@ No license file was found at the repository root during review. Add a `LICENSE` 
 ⭐ If you find this project useful, consider starring the repository!
 
 </div>
-
-## 🤝🏿 **Contributing**
-
-This portfolio represents my personal learning journey through the IBM Data Science Professional Certificate. While this is primarily a showcase of my work, I welcome discussions, feedback, and collaborations on data science projects.
 
 ## 📧 **Contact**
 
